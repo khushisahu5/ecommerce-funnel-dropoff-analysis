@@ -3,8 +3,9 @@
 An end-to-end data analytics project analyzing **1.1M+ e-commerce clickstream events** to uncover user journey bottlenecks, cart abandonment patterns, and brand-level conversion performance.
 
 ## 📊 Dashboard Preview
-(`[View Interactive Tableau Dashboard](your-tableau-link)`https://public.tableau.com:9443/views/ecommerce_funnel_dashboard/E-CommerceConversionFunnelDrop-offAnalysis?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+[View Live Interactive Tableau Dashboard](https://public.tableau.com/views/ecommerce_funnel_dashboard/E-CommerceConversionFunnelDrop-offAnalysis?:language=en-US&:display_count=n&:origin=viz_share_link)
 
+![E-Commerce Conversion Funnel & Drop-off Analysis](dashboard_preview.png)
 ---
 
 ## 🔍 Key Business Insights
