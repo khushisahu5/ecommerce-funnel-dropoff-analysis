@@ -1,0 +1,14 @@
+# Ignore large datasets and raw data folders
+*.csv
+data/
+
+# Ignore Python virtual environments and cache
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Ignore environment secrets and OS files
+.env
+.DS_Store
+Thumbs.db
